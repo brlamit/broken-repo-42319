@@ -1,5 +1,5 @@
 Project Notes
-=============
+
 
 This file contains important project notes.
 
@@ -14,3 +14,6 @@ This file contains important project notes.
 
 - Performance optimization discussed
 - Database schema finalized
+
+- Authentication planning notes
+- Authentication discussion added

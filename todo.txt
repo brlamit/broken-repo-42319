@@ -2,7 +2,6 @@ TODO List
 =========
 
 - [X] Complete feature A
-- [ ] Review feature B
-- [ ] Update documentation
+- [X] Review feature B
+- [X] Update documentation
 
-This line should not be here - it was added by mistake.
