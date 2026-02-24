@@ -29,6 +29,30 @@ This is a simple project with documentation files.
 - `git rm` and file edits to remove secrets
 - `git reflog` to recover lost commits (if needed)
 
+
+### Task 2: Logical Commits and Conventional Messages
+- At least three logical commits were created from the "quick fix" using interactive rebase.
+- Conventional commit messages were used: `feat:`, `fix:`, `refactor:`.
+
+### Task 4: Conflict Resolution
+- A merge conflict occurred in `notes.txt`.
+- All content from both branches was preserved in the final resolution.
+
+### Task 5: Production Scenario for Secret Exposure
+- See `PRODUCTION_SCENARIO.md` for a detailed incident response plan.
+
+### Task 6: Rebase vs Merge
+- Rebase was chosen for `feature/login` onto `main` to maintain a linear history and simplify review.
+- All conflicts were resolved during the rebase.
+- Confirmation: `feature/login` was rebased onto `main` and is now up to date.
+
+### Verification
+- `todo.txt` is correct and up to date.
+- `secrets.txt` contains no secrets (API_KEY removed).
+- All branches (`main`, `feature/login`) are synced with remote.
+
+---
+
 ### Explanations for Choices
 - **Rebase vs Merge:** Used rebase for cleaning up commit history (Task 2) to keep history linear and readable. Used merge for resolving branch conflicts (Task 4) to preserve both sets of changes and document the resolution.
 - **Revert vs Reset:** Used revert to undo mistakes (Task 3) because it preserves public history and is safer for collaborative work.
